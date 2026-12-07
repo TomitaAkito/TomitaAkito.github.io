@@ -19,8 +19,8 @@ summary: "デジタル卒業アルバムに掲載する動画(ビデオクリッ
 ---
 
 <figure>
-  <img src="/assets/img/post/videoclip/poster3.png" alt="MRを用いたお絵描き水族館 システム概要">
-  <figcaption>システム概要</figcaption>
+  <img src="/assets/img/research/videoclips/abstract-img.png" alt="VideoClip自動生成の一手法 研究概要">
+  <figcaption>研究概要</figcaption>
 </figure>
 
 ## 概要
@@ -81,9 +81,9 @@ summary: "デジタル卒業アルバムに掲載する動画(ビデオクリッ
 - **Akito Tomita**, Koichi Nishimura, Nobutaka Hayama, Masahiro Oga, Yuta Muraki, "A Method for Automatically Generating Video Clips for Graduation Albums Using Visual Features and Appearance Times", In Proceedings of the NICOGRAPH International 2026, (2026). [[学会サイト ↗](https://www.art-science.org/nicograph/nicoint2026/)]
 
 ### 国内学会・研究発表会
-- **冨田 暁翔**，西村 晃一，村木 祐太，“視覚的余韻を考慮した適応型アンカー拡張方式に基づく卒業アルバム用 Video Clips 自動生成の一手法”，情報処理学会 第89回全国大会 講演論文集，(2027)，to appear．
-- **冨田 暁翔**，西村 晃一，葉山 恒生，大賀 将弘，村木 祐太，“発話区間推定と音声イベント検出に基づく卒業アルバム用 Video Clips 自動生成の一手法”，関西医科大学・大阪工業大学 第1回合同研究発表会，(2026)．[[大学トピックス ↗](https://www.oit.ac.jp/news/topics/l6l89f0000001zdc.html)]
-- **冨田 暁翔**，西村 晃一，村木 祐太，“被写体抽出とグループ化に基づく卒業アルバム用 Video Clips 自動生成の一手法”，2026年度 第54回 画像電子学会年次大会，(2026)．[[学会サイト ↗](https://www.iieej.org/annualconf/2026nenji-top/)]
-- **冨田 暁翔**，西村 晃一，村木 祐太，“顕著性と登場時間を考慮した被写体抽出に基づく卒業アルバム用 Movie Clip の一手法”，情報処理学会 第88回全国大会 講演論文集，(2026)．[[論文・大会情報 ↗](https://www.ipsj.or.jp/event/taikai/88/WEB/data/pdf/6Y-02.html)]
+- **冨田 暁翔**，西村 晃一，村木 祐太，“視覚的余韻を考慮した適応型アンカー拡張方式に基づく卒業アルバム用Video Clips自動生成の一手法”，情報処理学会 第89回全国大会 講演論文集，(2027)，to appear．
+- **冨田 暁翔**，西村 晃一，葉山 恒生，大賀 将弘，村木 祐太，“発話区間推定と音声イベント検出に基づく卒業アルバム用Video Clips自動生成の一手法”，関西医科大学・大阪工業大学 第1回合同研究発表会，(2026)．[[大学トピックス ↗](https://www.oit.ac.jp/news/topics/l6l89f0000001zdc.html)]
+- **冨田 暁翔**，西村 晃一，村木 祐太，“被写体抽出とグループ化に基づく卒業アルバム用Video Clips自動生成の一手法”，2026年度 第54回 画像電子学会年次大会，(2026)．[[学会サイト ↗](https://www.iieej.org/annualconf/2026nenji-top/)]
+- **冨田 暁翔**，西村 晃一，村木 祐太，“顕著性と登場時間を考慮した被写体抽出に基づく卒業アルバム用Movie Clipの一手法”，情報処理学会 第88回全国大会 講演論文集，(2026)．[[論文・大会情報 ↗](https://www.ipsj.or.jp/event/taikai/88/WEB/data/pdf/6Y-02.html)]
 
 
